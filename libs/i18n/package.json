@@ -1,0 +1,6 @@
+{
+  "name": "@skeleton/i18n",
+  "version": "0.0.0",
+  "private": true,
+  "description": "i18next locale files for Skeleton UI"
+}
